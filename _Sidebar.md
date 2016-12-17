@@ -1,1 +1,1 @@
-sdfasdf
+We are continously looking for new latex/lyx templates. 
