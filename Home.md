@@ -9,4 +9,10 @@ There are several repositories, which contain:
 3. Presentation Slides
 4. Curriculum Vitae
 
-Follow this [link](https://github.com/tugLatexTemplates) to get to the repositories. 
+Follow this [link](https://github.com/tugLatexTemplates) to see the repositories. 
+
+
+## What is in the repository?
+1. You will find an example.pdf in every repository to have a preview of the template.
+2. Tex or Lyx file.
+3. Images and logos, which are shown in the example.pdf are in the repository. 
