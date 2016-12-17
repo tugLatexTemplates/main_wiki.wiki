@@ -10,6 +10,3 @@ There are several repositories, which contain:
 4. Curriculum Vitae
 
 Follow this [link](https://github.com/tugLatexTemplates) to get to the repositories. 
-
-*****************
-##Frequent Asked Questions
