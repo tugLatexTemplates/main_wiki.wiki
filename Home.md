@@ -2,22 +2,13 @@
 
 You are on the main wiki page, where you can find links to all templates.
 
-### Master Thesis
+There are several repositories, which contain:
 
-blah blah
+1. Master Thesis
+2. Bachelor Thesis
+3. Presentation Slides
+4. Curriculum Vitae
 
-### Bachelor Thesis
-
-dsfsaf
-
-### Presentation Slides
-
-dsfasf
-
-### Curriculum Vitae
-
-fasdf
 
 *****************
 ##Frequent Asked Questions
-_____________
