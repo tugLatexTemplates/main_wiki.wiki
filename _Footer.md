@@ -1,1 +1,1 @@
-This is a footer!
+TUG Latex Templates
