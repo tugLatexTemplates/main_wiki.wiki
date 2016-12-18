@@ -1,1 +1,1 @@
-TUG Latex Templates
+[Home](https://github.com/tugLatexTemplates/main_wiki/wiki) | TUG Latex Templates
