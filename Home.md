@@ -18,6 +18,10 @@ Follow this [link](https://github.com/tugLatexTemplates) to see the repositories
 2. **Tex** or **Lyx file**.
 3. **Images** and **logos**, which are shown in the example.pdf are in the repository. 
 
+
+
+***
+
 ### The Idea behind!
 There is no common place of where you can download templates. Institutes povide sometimes one, but in most cases those are neglected and does neither fulfill the Graz University corporate design nor those are free of warnings or even errors. 
 
