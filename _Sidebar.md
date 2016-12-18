@@ -1,1 +1,1 @@
-We are continously looking for new latex/lyx templates. 
+We are continously looking for new latex/lyx templates. Check out this [link](https://github.com/tugLatexTemplates/main_wiki/wiki/Upload-a-Template).
