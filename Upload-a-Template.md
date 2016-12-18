@@ -13,5 +13,5 @@
 
 ### In order to upload a template, there are several possibilities.
 
-1. Request: sdafsdafdsafdsafsdajk
-2. Ask from your repo
+1. Get a member of the tugLatexTemplates organization.
+2. Ask a member to fork from your repository into tugLatexTemplates.
