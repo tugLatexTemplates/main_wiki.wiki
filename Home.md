@@ -2,7 +2,7 @@
 
 You are on the main wiki page, where you can find links to all templates.
 
-There are several repositories, which contain:
+There are several repositories, which contain templates for:
 
 1. Master Thesis
 2. Bachelor Thesis
