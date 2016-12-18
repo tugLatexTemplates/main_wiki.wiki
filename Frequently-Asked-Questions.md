@@ -15,6 +15,3 @@ A: [TEXstudio](http://www.texstudio.org/).
 
 ### Q: I have found a mistake in the template, how to solve it?
 A: We have prepared instructions on this link.
-
-### Q: fdsafdsafasfdsafsaf
-A:
