@@ -1,1 +1,1 @@
- TUG Latex Templates | [Home](https://github.com/tugLatexTemplates/main_wiki/wiki) | [Repositories](https://github.com/tugLatexTemplates)
+ TUG Latex Templates | [Home](https://github.com/tugLatexTemplates/main_wiki/wiki) | [Download](https://github.com/tugLatexTemplates) | [Questions](https://github.com/tugLatexTemplates/main_wiki/wiki/Frequently-Asked-Questions) | [Upload](https://github.com/tugLatexTemplates/main_wiki/wiki/Upload-a-Template)
