@@ -1,6 +1,6 @@
 ### By uploading a template, it must confirm some guidelines:
 
-1. **Repository Name**: _type_course_format_
+1. Repository Name: **_type_course_format_**
 
     + type: _master_tesis_, _bac_thesis_, _prot_ for protocol, _pres_ for presentation, _cv_ for curriculum vitae
     + course (optional): i.e. abrevation for the institute or for the lecture.
