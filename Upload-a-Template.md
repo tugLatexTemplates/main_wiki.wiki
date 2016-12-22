@@ -9,7 +9,7 @@
     Examples: _master_thesis_tex_, _bac_thesis_lyx_, _prot_get_tex_, _prot_get_lyx_
 
 2. It must contain an **_example.pdf_**, which gives a preview of the template.
-
+3. Add a **_README.md_**, where you describe your repository. 
 
 ### In order to upload a template, there are several possibilities.
 
